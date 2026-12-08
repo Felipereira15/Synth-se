@@ -52,7 +52,7 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+![Moodboard](Moodboard.jpg)
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Je crois que 2D dessiné va vraiment aider les personnages et actions a pop grâce au contours épais
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : dark fantasy
@@ -65,7 +65,9 @@ Insérez l'image ici
 
 - Croquis de l'interface (écran principal, HUD, menu)l :
 
-Insérez l'image ici
+![Écran Principale](Menu.jpg)
+![HUD](Hud.jpg)
+![Menu](Pause.jpg)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
