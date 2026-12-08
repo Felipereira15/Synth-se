@@ -1,6 +1,6 @@
 # Synthèse
-c est un jeu
-# Titre du jeu
+
+Mana Mania
 
 Phrase choc : Collectionne les tous!
 
