@@ -37,14 +37,14 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Tu améliore tes cartes mais a chaque boss que tu bas tu débloques un nouveau boss qui est plus difficile que l'autre qui garde le jeu constament difficile
 - **Les mécaniques** : 
     - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : Acheter les cartes x
-    - Mécanique secondaire : Faire des combos de cartes x
+    - Mécanique cœur : Le tableau/jeu
+    - Mécanique secondaire : achats des cartes
 - **La boucle et les phases de jeu** :
     - Boucle (action → rétroaction → récompense) : Achète des cartes, Fini le tableau/niveau et bas le boss, obtient de l'argent et achète plus de cartes.
     - Phase 1 : Acheter les cartes dans le monde réel (transition : création de ton deck)
     - Phase 2 : Jouer sur le tableau (transition : gagner/perdre puis retourner au vrai monde avec ton argent)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : Le choix des booster packs et la préparation de deck avant une partie
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : T'es un jeune adulte qui habite seule qui désire de remplir sa collection de cartes, il a besoin d'argent pour ensuite acheter plus de cartes.
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : T'es un jeune adulte qui habite seule qui désire de remplir sa collection de cartes, il a besoin d'argent pour ensuite acheter plus de cartes pour jouer a son jeu.
 
 ### En quoi le concept répond aux attentes du public
 
@@ -56,14 +56,14 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Je crois que 2D dessiné va vraiment aider les personnages et actions a pop grâce au contours épais
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : dark fantasy
-    - Quel est le lien avec le projet? Le jeu est dans un thème de magie et chevaliers et le xxxxxx
+    - Quel est le lien avec le projet? Le jeu est dans un thème de magie et chevaliers
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : Planewalker (titre) et Lazy Dog (interface)
     - Quel est le lien avec le projet? Je trouve que les 2 fonts ont un style écrit a la main comme des Manuscrit ou des tomes magiques
-- Ambiance sonore et musique : ...
+- Ambiance sonore et musique : ?
 
 ## 4. La maquette
 
-- Croquis de l'interface (écran principal, HUD, menu)l :
+- Croquis de l'interface (écran principal, HUD, menu) :
 
 ![Écran Principale](Menu.jpg)
 ![HUD](Hud.jpg)
@@ -71,39 +71,39 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+![Mécaniques](mécaniques.jpg)
 
 ## 5. Le plan de développement
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
+- Tâche : Art de concepte
+- Tâche : Prototype
+- Tâche : Définir le concèpte core
+- Intervenants : 
 - Livrable de fin de phase : ...
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : création des mécaniques
+- Tâche : Design de l'interface
+- Tâche : création des assets
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : utilistateurs (beta alpha)
+- Tâche : Réparations de bogues
+- Tâche : Publicités Youtube
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Contenu additionel (DLC)
+- Tâche : Mise a jours (hotfix)
+- Tâche : Écouter a la communauté
 - Intervenants : ...
 - Livrable (ou mesure de succès) : ...
 
@@ -116,17 +116,17 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | 2 nouveaux personnages |
+| 2 | 25 nouvelles cartes et un système de trade de cartes  |
+| 3 | 2 Chemins alternatifs avec 15 boss et 2 boss final  |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : des publicités sur Youtube (pourquoi elle rejoint le public cible : Le jeu est fait pour les ados qui sont généralement plus sur les résaux sociaux que d'autres)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : L'achat de cartes dans un monde réel et avoir un cartable virtuelle de cartes.
+- Ce qui le distingue de la concurrence : La flexibilité des combos rend le jeu rejouable a l'infini.
+- Pourquoi il pourrait attirer des contributeurs : Les roguelikes sont très populaires depuis les dernières années et le concepte de gambling pourrait attirer un grand nombre de joueurs qui désire la stimulation d'avoir quelque chose de hyper rare.
 
 ## 8. Sources et crédits
 
