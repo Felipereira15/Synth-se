@@ -71,7 +71,7 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-![Mécaniques](mécaniques.jpg)
+![Mécaniques](mécaniques.png)
 
 ## 5. Le plan de développement
 
