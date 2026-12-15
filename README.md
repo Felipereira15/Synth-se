@@ -2,7 +2,7 @@
 
 Mana Mania
 
-Phrase choc : Collectionne les tous!
+Phrase choc : Devient le mage que t'as toujours rêver d'être!
 
 - Type de projet : jeu vidéo
 - Auteur : Felipe Pereira   
@@ -11,9 +11,9 @@ Phrase choc : Collectionne les tous!
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Les joeurs de 16+ qui aiment être collectionneurs  et les hack and slash
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de stratégies difficiles) : Les joeurs de 16+ qui aiment être collectionneurs  et les hack and slash
 
-Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissantes
+Ce qui est important pour ce public : c'est d'avoir un sentiment de réussite et un haut niveau de dopamine
 
 ### La concurrence
 
@@ -30,8 +30,6 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : 30min/1h30 , tu voudras recommencer pour avoir des meilleurs cartes et débloqués des pouvoirs.
 
 ### Les éléments importants appliqués au projet
-
-<!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : voir tes combos de cartes synergisé et voir tous les énemies se faire tuers repidement
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Tu améliore tes cartes mais a chaque boss que tu bas tu débloques un nouveau boss qui est plus difficile que l'autre qui garde le jeu constament difficile
@@ -109,8 +107,8 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : manque de temps (solution : ...)
+- Risque 2 :  (solution : ...)
 
 ## 6. Le plan de financement
 
@@ -132,4 +130,4 @@ Ce qui est important pour ce public : C'est d'avoir les cartes le plus pusissant
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : rien
