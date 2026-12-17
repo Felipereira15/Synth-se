@@ -46,7 +46,9 @@ Ce qui est important pour ce public : c'est d'avoir un sentiment de réussite et
 
 ### En quoi le concept répond aux attentes du public
 
-...
+ils s'attentent a avoir une niveau cosntatn de diffucluter et un jeu tres rejoueable
+
+
 
 ## 3. La direction artistique (moodboard)
 
@@ -78,37 +80,37 @@ Ce qui est important pour ce public : c'est d'avoir un sentiment de réussite et
 - Tâche : Art de concepte
 - Tâche : Prototype
 - Tâche : Définir le concèpte core
-- Intervenants : 
-- Livrable de fin de phase : ...
+- Intervenants : Artiste de concepte/ Programmeur
+- Livrable de fin de phase : Prototype du jeu
 
 ### Production
 
 - Tâche : création des mécaniques
 - Tâche : Design de l'interface
 - Tâche : création des assets
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Intervenants : programmeurs/ game designers
+- Livrable de fin de phase : Version complet du jeu
 
 ### Postproduction
 
 - Tâche : utilistateurs (beta alpha)
 - Tâche : Réparations de bogues
 - Tâche : Publicités Youtube
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Intervenants : testeurs/programmeurs
+- Livrable de fin de phase : Version final du jeu
 
 ### Opération
 
 - Tâche : Contenu additionel (DLC)
 - Tâche : Mise a jours (hotfix)
 - Tâche : Écouter a la communauté
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Intervenants : equipe de marketing/programmeur
+- Livrable (ou mesure de succès) : DLC ou jeu mis a jour
 
 ### Les risques
 
-- Risque 1 : manque de temps (solution : ...)
-- Risque 2 :  (solution : ...)
+- Risque 1 : manque de temps (solution : pas de date de sortie)
+- Risque 2 : jeu qui bogue  (solution : tester le jeu constament)
 
 ## 6. Le plan de financement
 
@@ -128,6 +130,11 @@ Ce qui est important pour ce public : c'est d'avoir un sentiment de réussite et
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
+- « Antique Beige Parchment Scroll PNG
+ », par Elenore Fritsch , [Source](https://www.pngall.com/scroll-png/), [Licence](Free Personal Use)
+
+- « Worn Yellow Scroll Paper PNG
+ », par Phillip Macias , [Source](https://www.pngall.com/scroll-png/download/14646/), [Licence](Free Personal Use)
+- « 
+The Legend of Zelda: A Link to the Past », par Koji Kondo, [Source](https://youtu.be/IyMb_qurftI), [Licence](nintendo.com)
 - Contenu généré par IA : outil et version, requête utilisée : rien
